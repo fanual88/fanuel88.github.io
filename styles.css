@@ -1,0 +1,147 @@
+/* --- Global and Body Styling --- */
+body {
+    font-family: 'Arial', sans-serif;
+        display: flex;
+            flex-direction: column; /* Stack elements vertically */
+                align-items: center;
+                    justify-content: center;
+                        min-height: 100vh;
+                            margin: 0;
+                                /* Default Background Style - Will be changed by JS */
+                                    background-color: #f0f2f5; 
+                                        transition: background-color 0.5s ease;
+                                        }
+
+                                        /* --- Profile Card Styling --- */
+                                        .profile-card {
+                                            background: white;
+                                                border-radius: 15px;
+                                                    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+                                                        padding: 30px;
+                                                            width: 90%;
+                                                                max-width: 400px;
+                                                                    text-align: center;
+                                                                        margin-top: 150px; /* Space for the background editor */
+                                                                            margin-bottom: 30px;
+                                                                                position: relative;
+                                                                                }
+
+                                                                                .profile-photo {
+                                                                                    width: 120px;
+                                                                                        height: 120px;
+                                                                                            border-radius: 50%;
+                                                                                                object-fit: cover;
+                                                                                                    margin-top: -80px; /* Pulls the photo up into a header area */
+                                                                                                        border: 5px solid white;
+                                                                                                            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                                                                                                            }
+
+                                                                                                            .profile-header h1 {
+                                                                                                                margin-top: 10px;
+                                                                                                                    margin-bottom: 5px;
+                                                                                                                        color: #333;
+                                                                                                                        }
+
+                                                                                                                        .title {
+                                                                                                                            color: #007bff; /* A nice blue accent */
+                                                                                                                                font-weight: 600;
+                                                                                                                                    font-size: 1em;
+                                                                                                                                        margin-bottom: 20px;
+                                                                                                                                        }
+
+                                                                                                                                        .profile-bio {
+                                                                                                                                            padding: 15px 0;
+                                                                                                                                                border-top: 1px solid #eee;
+                                                                                                                                                    border-bottom: 1px solid #eee;
+                                                                                                                                                        margin-bottom: 20px;
+                                                                                                                                                            color: #555;
+                                                                                                                                                            }
+
+                                                                                                                                                            /* --- Social Links Styling --- */
+                                                                                                                                                            .social-links {
+                                                                                                                                                                display: flex;
+                                                                                                                                                                    flex-direction: column;
+                                                                                                                                                                        gap: 10px;
+                                                                                                                                                                            margin-bottom: 20px;
+                                                                                                                                                                            }
+
+                                                                                                                                                                            .social-links a {
+                                                                                                                                                                                display: flex;
+                                                                                                                                                                                    align-items: center;
+                                                                                                                                                                                        justify-content: center;
+                                                                                                                                                                                            padding: 12px 20px;
+                                                                                                                                                                                                border-radius: 8px;
+                                                                                                                                                                                                    text-decoration: none;
+                                                                                                                                                                                                        font-weight: bold;
+                                                                                                                                                                                                            color: white;
+                                                                                                                                                                                                                transition: background-color 0.3s, transform 0.1s;
+                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                .social-links a i {
+                                                                                                                                                                                                                    margin-right: 10px;
+                                                                                                                                                                                                                        font-size: 1.2em;
+                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                        /* Specific Social Media Colors */
+                                                                                                                                                                                                                        .instagram {
+                                                                                                                                                                                                                            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                            .youtube {
+                                                                                                                                                                                                                                background-color: #ff0000;
+                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                .social-links a:hover {
+                                                                                                                                                                                                                                    transform: translateY(-2px);
+                                                                                                                                                                                                                                        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                        /* --- Background Controls Styling --- */
+                                                                                                                                                                                                                                        .background-controls {
+                                                                                                                                                                                                                                            position: fixed; /* Keep it visible at the top */
+                                                                                                                                                                                                                                                top: 0;
+                                                                                                                                                                                                                                                    left: 0;
+                                                                                                                                                                                                                                                        width: 100%;
+                                                                                                                                                                                                                                                            padding: 15px;
+                                                                                                                                                                                                                                                                background-color: #333;
+                                                                                                                                                                                                                                                                    color: white;
+                                                                                                                                                                                                                                                                        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+                                                                                                                                                                                                                                                                            z-index: 1000; /* Ensure it stays above the card */
+                                                                                                                                                                                                                                                                                display: flex;
+                                                                                                                                                                                                                                                                                    flex-wrap: wrap;
+                                                                                                                                                                                                                                                                                        align-items: center;
+                                                                                                                                                                                                                                                                                            justify-content: space-around;
+                                                                                                                                                                                                                                                                                                gap: 10px;
+                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                .background-controls label,
+                                                                                                                                                                                                                                                                                                .background-controls h3 {
+                                                                                                                                                                                                                                                                                                    margin: 0 10px;
+                                                                                                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                                                                                                    .background-controls input[type="text"],
+                                                                                                                                                                                                                                                                                                    .background-controls input[type="color"] {
+                                                                                                                                                                                                                                                                                                        padding: 5px;
+                                                                                                                                                                                                                                                                                                            border-radius: 5px;
+                                                                                                                                                                                                                                                                                                                border: none;
+                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                .background-controls button {
+                                                                                                                                                                                                                                                                                                                    padding: 8px 15px;
+                                                                                                                                                                                                                                                                                                                        border: none;
+                                                                                                                                                                                                                                                                                                                            border-radius: 5px;
+                                                                                                                                                                                                                                                                                                                                background-color: #007bff;
+                                                                                                                                                                                                                                                                                                                                    color: white;
+                                                                                                                                                                                                                                                                                                                                        cursor: pointer;
+                                                                                                                                                                                                                                                                                                                                            transition: background-color 0.2s;
+                                                                                                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                                                                                                            .background-controls button:hover {
+                                                                                                                                                                                                                                                                                                                                                background-color: #0056b3;
+                                                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                                                .background-controls input[type="color"] {
+                                                                                                                                                                                                                                                                                                                                                    width: 40px;
+                                                                                                                                                                                                                                                                                                                                                        height: 30px;
+                                                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                                        
